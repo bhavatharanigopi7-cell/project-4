@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhavatharani | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌤 Weather Dashboard</h1>
+        <p>Welcome to Bhavatharani's Weather App</p>
+    </header>
+
+    <main class="container">
+
+        <form id="form">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name..."
+                autocomplete="off"
+            >
+            <button type="submit" id="searchBtn">Search</button>
+        </form>
+
+        <p id="status">Search for a city to see its weather.</p>
+
+        <section id="currentWeather"></section>
+
+        <h2 id="forecastTitle"></h2>
+        <section id="forecast" class="forecast-grid"></section>
+
+    </main>
+
+    <footer>
+        <p>Designed & Developed by Bhavatharani ❤️</p>
+        <p>Live Weather Dashboard | Project 04</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+  
